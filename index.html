@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FindMyGift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="FindMyGift home">
+      <span class="gift-icon" aria-hidden="true"></span>
+      <span>FindMyGift</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#explore">Explore</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-card">
+      <div class="hero-copy">
+        <p class="eyebrow">Thoughtful gifting starts here</p>
+        <h1>Find elegant<br>gift ideas in<br><span>seconds.</span></h1>
+        <p class="hero-desc">Personalized gift suggestions based on age, interest, occasion, and budget.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#explore"><span class="btn-gift" aria-hidden="true"></span>Find a Gift</a>
+          <a class="btn secondary" href="#results-section">Explore Ideas</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Pink gift illustration">
+        <div class="sparkles"></div>
+        <img src="gift-hero.png" alt="Pink gift box" />
+      </div>
+    </section>
+
+    <section id="explore" class="form-card">
+      <form id="giftForm" novalidate>
+        <div class="field">
+          <label for="age">Recipient Age</label>
+          <select id="age" required>
+            <option value="" selected>Select age</option>
+            <option value="10-15">10-15</option>
+            <option value="16-20">16-20</option>
+            <option value="21-30">21-30</option>
+            <option value="31-45">31-45</option>
+            <option value="46+">46+</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="interest">Interest</label>
+          <select id="interest" required>
+            <option value="" selected>Select interest</option>
+            <option value="Beauty & Care">Beauty & Care</option>
+            <option value="Technology & Electronics">Technology & Electronics</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Sports">Sports</option>
+            <option value="Jewellery">Jewellery</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="occasion">Occasion</label>
+          <select id="occasion" required>
+            <option value="" selected>Select occasion</option>
+            <option value="Birthday">Birthday</option>
+            <option value="Graduation">Graduation</option>
+            <option value="Anniversary">Anniversary</option>
+            <option value="Holiday">Holiday</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="budget">Budget (USD)</label>
+          <input id="budget" type="number" min="1" max="5000" placeholder="e.g. 60" required />
+        </div>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit"><span class="btn-gift" aria-hidden="true"></span>Suggest Gift</button>
+          <button class="btn clear" id="clearBtn" type="button">Clear</button>
+        </div>
+
+        <p class="tip"><span class="bulb" aria-hidden="true">💡</span><strong>Tip:</strong> Choose a specific interest and budget to get better results.</p>
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="results-section" class="results-section">
+      <div class="section-head">
+        <h2>Suggested Gifts</h2>
+        <button id="filterChip" class="chip hidden" type="button"></button>
+      </div>
+
+      <div id="resultsBox" class="results-box empty">
+        <div id="emptyState" class="empty-state">
+          <div class="empty-icon"><span class="gift-icon big" aria-hidden="true"></span></div>
+          <h3>Your suggested gifts will appear here</h3>
+          <p>Fill in your preferences and click “Suggest Gift” to get started.</p>
+        </div>
+        <div id="cards" class="cards" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div>
+      <a class="brand footer-brand" href="#home"><span class="gift-icon" aria-hidden="true"></span><span>FindMyGift</span></a>
+      <p>Thoughtful gifts for every moment.</p>
+    </div>
+    <div><h4>Company</h4><a href="#home">About</a><a href="#contact">Contact</a></div>
+    <div><h4>Contact</h4><p>Elaf@hotmail.com</p><p>@findmygift</p></div>
+    <p class="copyright">© 2026 FindMyGift. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
